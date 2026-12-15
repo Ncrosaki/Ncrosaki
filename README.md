@@ -1,14 +1,9 @@
-```
-███╗   ██╗ ██████╗██████╗  ██████╗ 
-████╗  ██║██╔════╝██╔══██╗██╔═══██╗
-██╔██╗ ██║██║     ██████╔╝██║   ██║
-██║╚██╗██║██║     ██╔══██╗██║   ██║
-██║ ╚████║╚██████╗██║  ██║╚██████╔╝
-╚═╝  ╚═══╝ ╚═════╝╚═╝  ╚═╝ ╚═════╝ 
-```
+<p align="center">
+  <img src="Ncrosaki/ncro-banner.svg" alt="NCRO" width="480">
+</p>
 
 Ando en andadas cada que puedo. Programo en Python. Hago herramientas
-especializadas para el dia a dia, casi siempre para Linux.
+especializadas para el día a día, casi siempre para Linux.
 
 *Lo mejor se hace esperar.*
 
